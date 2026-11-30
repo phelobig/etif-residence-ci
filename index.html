@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <div class="scroll-progress" id="scrollProgress"></div>
   <div class="topbar">
     <div class="container topbar-inner">
       <span>Cocody · Angré 8<sup>e</sup> tranche, Abidjan</span>
@@ -29,6 +30,7 @@
       <nav class="nav" id="mainNav" aria-label="Navigation principale">
         <a href="#top">Accueil</a>
         <a href="#hebergements">Hébergements</a>
+        <a href="#reservation">Réservation</a>
         <a href="#prestations">Services</a>
         <a href="#apropos">À propos</a>
         <a href="#temoignages">Témoignages</a>
@@ -86,15 +88,15 @@
         </div>
         <div class="listing-grid">
           <article class="listing-card reveal">
-            <img src="assets/img/ad-03.jpg" alt="Mini 2 pièces à ETIF Résidence CI" loading="lazy">
+            <img src="assets/img/residence-02.jpg" alt="Mini 2 pièces à ETIF Résidence CI" loading="lazy">
             <div class="listing-body"><span class="listing-tag">Coup de cœur</span><h3>Mini 2 pièces · Standing</h3><p>Design élégant et moderne, idéal pour un séjour en couple ou en déplacement.</p><a href="https://wa.me/2250702276674?text=Bonjour%20ETIF%20R%C3%A9sidence%20CI%2C%20je%20souhaite%20r%C3%A9server%20le%20mini%202%20pi%C3%A8ces." target="_blank" rel="noopener">Réserver →</a></div>
           </article>
           <article class="listing-card reveal">
-            <img src="assets/img/ad-15.jpg" alt="Cuisine équipée de la résidence" loading="lazy">
+            <img src="assets/img/residence-03.jpg" alt="Cuisine équipée de la résidence" loading="lazy">
             <div class="listing-body"><span class="listing-tag">Équipé</span><h3>Cuisine complète</h3><p>Réfrigérateur, micro-ondes, cuisinière à four et chauffe-eau à votre disposition.</p><a href="#prestations">Voir les services →</a></div>
           </article>
           <article class="listing-card reveal">
-            <img src="assets/img/ad-45.jpg" alt="Jacuzzi de la résidence" loading="lazy">
+            <img src="assets/img/residence-04.jpg" alt="Jacuzzi de la résidence" loading="lazy">
             <div class="listing-body"><span class="listing-tag">Bien-être</span><h3>Espace Jacuzzi</h3><p>Un grand Jacuzzi relaxant pour prolonger votre bien-être sur place.</p><a href="#galerie">Voir la galerie →</a></div>
           </article>
         </div>
@@ -160,9 +162,9 @@
           <h2>Conseils &amp; inspirations pour <em>votre séjour.</em></h2>
         </div>
         <div class="journal-grid">
-          <article class="post reveal"><img src="assets/img/cadre-02.jpg" alt="Ambiance à Cocody" loading="lazy"><div><h3>Bien choisir son quartier à Abidjan</h3><p>Pourquoi Cocody Angré reste un choix privilégié pour un séjour calme et pratique.</p><a href="#localisation">Découvrir →</a></div></article>
-          <article class="post reveal"><img src="assets/img/ad-15.jpg" alt="Cuisine équipée" loading="lazy"><div><h3>Voyager léger, vivre comme chez soi</h3><p>Les équipements qui changent tout lors d'un séjour de plusieurs nuits.</p><a href="#prestations">Lire les services →</a></div></article>
-          <article class="post reveal"><img src="assets/img/ad-45.jpg" alt="Espace détente" loading="lazy"><div><h3>Prendre le temps de se détendre</h3><p>Comment profiter pleinement de votre espace extérieur et du Jacuzzi.</p><a href="#galerie">Voir les photos →</a></div></article>
+          <article class="post reveal"><img src="assets/img/residence-01.jpg" alt="Ambiance à Cocody" loading="lazy"><div><h3>Bien choisir son quartier à Abidjan</h3><p>Pourquoi Cocody Angré reste un choix privilégié pour un séjour calme et pratique.</p><a href="#localisation">Découvrir →</a></div></article>
+          <article class="post reveal"><img src="assets/img/residence-03.jpg" alt="Cuisine équipée" loading="lazy"><div><h3>Voyager léger, vivre comme chez soi</h3><p>Les équipements qui changent tout lors d'un séjour de plusieurs nuits.</p><a href="#prestations">Lire les services →</a></div></article>
+          <article class="post reveal"><img src="assets/img/residence-04.jpg" alt="Espace détente" loading="lazy"><div><h3>Prendre le temps de se détendre</h3><p>Comment profiter pleinement de votre espace extérieur et du Jacuzzi.</p><a href="#galerie">Voir les photos →</a></div></article>
         </div>
       </div>
     </section>
@@ -183,14 +185,11 @@
           <h2>Les lieux, en images</h2>
         </div>
         <div class="gallery-grid" id="galleryGrid">
-          <button class="shot reveal" data-src="assets/img/couple-cles.jpg"><img src="assets/img/couple-cles.jpg" alt="Couple souriant avec la clé de la résidence" loading="lazy"><span>Voir</span></button>
-          <button class="shot reveal" data-src="assets/img/ad-03.jpg"><img src="assets/img/ad-03.jpg" alt="Accueil de la résidence" loading="lazy"><span>Voir</span></button>
-          <button class="shot reveal" data-src="assets/img/ad-15.jpg"><img src="assets/img/ad-15.jpg" alt="Cuisine entièrement équipée" loading="lazy"><span>Voir</span></button>
-          <button class="shot reveal" data-src="assets/img/ad-27.jpg"><img src="assets/img/ad-27.jpg" alt="Chambre confortable" loading="lazy"><span>Voir</span></button>
-          <button class="shot reveal" data-src="assets/img/ad-45.jpg"><img src="assets/img/ad-45.jpg" alt="Jacuzzi et bien-être" loading="lazy"><span>Voir</span></button>
-          <button class="shot reveal" data-src="assets/img/cadre-06.jpg"><img src="assets/img/cadre-06.jpg" alt="Cadre extérieur" loading="lazy"><span>Voir</span></button>
-          <button class="shot reveal" data-src="assets/img/visite-08.jpg"><img src="assets/img/visite-08.jpg" alt="Visite des lieux" loading="lazy"><span>Voir</span></button>
-          <button class="shot reveal" data-src="assets/img/detail-06.jpg"><img src="assets/img/detail-06.jpg" alt="Détail de l'aménagement" loading="lazy"><span>Voir</span></button>
+          <button class="shot reveal" data-src="assets/img/couple-cles.jpg"><img src="assets/img/couple-cles.jpg" alt="Les clés de votre séjour à ETIF Résidence CI" loading="lazy"><span>Voir</span></button>
+          <button class="shot reveal" data-src="assets/img/residence-01.jpg"><img src="assets/img/residence-01.jpg" alt="Vue d'ensemble de la résidence" loading="lazy"><span>Voir</span></button>
+          <button class="shot reveal" data-src="assets/img/residence-02.jpg"><img src="assets/img/residence-02.jpg" alt="Espace de vie" loading="lazy"><span>Voir</span></button>
+          <button class="shot reveal" data-src="assets/img/residence-03.jpg"><img src="assets/img/residence-03.jpg" alt="Ambiance intérieure" loading="lazy"><span>Voir</span></button>
+          <button class="shot reveal" data-src="assets/img/residence-04.jpg"><img src="assets/img/residence-04.jpg" alt="Détails & confort" loading="lazy"><span>Voir</span></button>
         </div>
       </div>
     </section>
@@ -223,6 +222,50 @@
       </div>
     </section>
 
+    <!-- RÉSERVATION / DEMANDE CLIENT -->
+    <section id="reservation" class="section reservation">
+      <div class="container reservation-grid">
+        <div class="reservation-copy reveal">
+          <p class="eyebrow"><span class="rule"></span> Votre projet</p>
+          <h2>Parlez-nous de <em>votre besoin.</em></h2>
+          <p>Renseignez vos informations et votre demande : nous vous répondons rapidement sur WhatsApp avec une proposition adaptée à votre séjour.</p>
+          <ul class="reservation-points">
+            <li>Réponse rapide, 7 jours sur 7</li>
+            <li>Disponibilités vérifiées en temps réel</li>
+            <li>Accompagnement personnalisé</li>
+          </ul>
+        </div>
+        <form class="reservation-form reveal" id="reservationForm">
+          <div class="form-row">
+            <label><span>Nom complet *</span><input type="text" name="name" required placeholder="Votre nom"></label>
+            <label><span>Téléphone / WhatsApp *</span><input type="tel" name="phone" required placeholder="+225 ..."></label>
+          </div>
+          <div class="form-row">
+            <label><span>Email</span><input type="email" name="email" placeholder="vous@exemple.com"></label>
+            <label><span>Type de séjour *</span>
+              <select name="stayType" required>
+                <option value="">Choisir…</option>
+                <option>Court séjour</option><option>Long séjour</option>
+                <option>Déplacement professionnel</option><option>Escapade en couple</option><option>Autre</option>
+              </select>
+            </label>
+          </div>
+          <div class="form-row form-row-3">
+            <label><span>Date d'arrivée</span><input type="date" name="arrival"></label>
+            <label><span>Nombre de nuits</span>
+              <select name="nights"><option>1 nuit</option><option>2 à 3 nuits</option><option>4 à 7 nuits</option><option>Plus d'une semaine</option></select>
+            </label>
+            <label><span>Nombre de personnes</span>
+              <select name="guests"><option>1 personne</option><option>2 personnes</option><option>3 personnes</option><option>4 personnes et +</option></select>
+            </label>
+          </div>
+          <label class="form-full"><span>Votre besoin / message *</span><textarea name="need" required rows="4" placeholder="Décrivez votre besoin : dates, préférences, questions…"></textarea></label>
+          <button class="btn btn-gold form-submit" type="submit">Envoyer ma demande sur WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+          <p class="form-hint">Vos informations sont envoyées directement sur WhatsApp. Aucune donnée n'est stockée sur le site.</p>
+        </form>
+      </div>
+    </section>
+
     <!-- CONTACT -->
     <section id="contact" class="section contact">
       <div class="container contact-panel reveal">
@@ -249,7 +292,7 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand"><img src="assets/logo-light.png" alt="ETIF Résidence CI" class="footer-logo"><p>Qualité · Confort · Élégance.<br>Votre séjour inoubliable à Abidjan.</p></div>
-      <div><h3>Navigation</h3><a href="#hebergements">Hébergements</a><a href="#prestations">Services</a><a href="#apropos">À propos</a><a href="#temoignages">Témoignages</a><a href="#journal">Journal</a><a href="#contact">Contact</a></div>
+      <div><h3>Navigation</h3><a href="#hebergements">Hébergements</a><a href="#reservation">Réservation</a><a href="#prestations">Services</a><a href="#apropos">À propos</a><a href="#temoignages">Témoignages</a><a href="#journal">Journal</a><a href="#contact">Contact</a></div>
       <div><h3>Réservation</h3><a href="tel:+2250702276674">+225 07 02 27 66 74</a><a href="https://wa.me/2250702276674?text=Bonjour%20ETIF%20R%C3%A9sidence%20CI%2C%20je%20souhaite%20r%C3%A9server%20un%20s%C3%A9jour." target="_blank" rel="noopener">WhatsApp</a><a href="#localisation">Cocody, Angré 8<sup>e</sup> tranche</a></div>
     </div>
     <div class="container footer-bottom"><span>© <span id="year">2026</span> ETIF Résidence CI. Tous droits réservés.</span><a href="#top">Retour en haut ↑</a></div>
