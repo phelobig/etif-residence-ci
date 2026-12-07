@@ -6,7 +6,7 @@
 - Section **Localisation** avec carte Google Maps intégrée aux coordonnées 5.39271354675293, -3.968291759490967.
 - `assets/js/script.js` — menu mobile, galerie avec lightbox, copie du numéro.
 - `assets/logo.png` et `assets/logo-light.png` — logo fourni par le client, version claire pour les fonds sombres.
-- `assets/img/` — photos fournies et images extraites des vidéos, dont `couple-cles.jpg` (couple souriant avec la clé de la résidence) utilisé dans le hero et la galerie.\n- Site en ligne : https://phelobig.github.io/etif-residence-ci/ (GitHub Pages, repo phelobig/etif-residence-ci).
+- `assets/img/` — photos fournies et images extraites des vidéos, uniquement les 4 photos de la dernière mise à jour (`wa-01.jpg` à `wa-04.jpg`).\n- Site en ligne : https://phelobig.github.io/etif-residence-ci/ (GitHub Pages, repo phelobig/etif-residence-ci).
 - `assets/video/etif-residence-ci.mp4` — vidéo de présentation **avec le nouveau numéro**.
 - `video-Modifiee-nouveau-contact.mp4` — copie de la vidéo corrigée, à la racine pour un accès rapide.
 
